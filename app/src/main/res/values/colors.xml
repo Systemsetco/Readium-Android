@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand color -->
+    <color name="primary">#667eea</color>
+    <color name="primary_dark">#5568d3</color>
+    <color name="primary_light">#8899ff</color>
+    
+    <!-- Secondary brand color -->
+    <color name="secondary">#764ba2</color>
+    <color name="secondary_dark">#5e3c82</color>
+    <color name="secondary_light">#9d6cc8</color>
+    
+    <!-- Tertiary color -->
+    <color name="tertiary">#f093fb</color>
+    
+    <!-- Background colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="background_dark">#121212</color>
+    
+    <!-- Text colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#B0B0B0</color>
+    
+    <!-- System colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    
+    <!-- Status bar and navigation bar -->
+    <color name="status_bar">#5568d3</color>
+    <color name="navigation_bar">#FFFFFF</color>
+</resources>
